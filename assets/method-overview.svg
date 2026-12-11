@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-labelledby="title desc">
+  <title id="title">AdapTax taxonomy-guided defense adaptation</title>
+  <desc id="desc">A clean three-panel overview of attack discovery, taxonomy adaptation, and defense synthesis.</desc>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#555"/></marker>
+    <marker id="ag" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#007A59"/></marker>
+    <marker id="ab" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#00659E"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#202020}.p{fill:#fafafa;stroke:#bbb;stroke-width:1.3}.t{font-size:20px;font-weight:700}.l{font-size:14px}.s{font-size:12px;fill:#444}.xs{font-size:11px;fill:#555}.b{font-weight:700}.box{fill:#fff;stroke:#666;stroke-width:1.4}.red{fill:#fff4ef;stroke:#b84f08}.green{fill:#eef9f5;stroke:#007a59}.blue{fill:#eff7fc;stroke:#00659e}.gold{fill:#fff8e7;stroke:#b77d00}.gray{fill:#f7f7f7;stroke:#999}.f{fill:none;stroke:#555;stroke-width:1.7;marker-end:url(#a)}.fg{fill:none;stroke:#007a59;stroke-width:1.8;marker-end:url(#ag)}.fb{fill:none;stroke:#00659e;stroke-width:1.8;marker-end:url(#ab)}
+    </style>
+  </defs>
+
+  <rect class="p" x="15" y="15" width="430" height="480" rx="12"/>
+  <rect class="p" x="460" y="15" width="455" height="480" rx="12"/>
+  <rect class="p" x="930" y="15" width="495" height="480" rx="12"/>
+  <text class="t" x="34" y="47">(a) Discover attacks</text>
+  <text class="t" x="479" y="47">(b) Adapt the taxonomy</text>
+  <text class="t" x="949" y="47">(c) Synthesize the defense</text>
+
+  <rect class="box green" x="38" y="84" width="112" height="58" rx="8"/>
+  <text class="l b" x="94" y="108" text-anchor="middle">Taxonomy</text>
+  <text class="l" x="94" y="130" text-anchor="middle">Tₜ</text>
+  <rect class="box blue" x="38" y="215" width="112" height="58" rx="8"/>
+  <text class="l b" x="94" y="239" text-anchor="middle">Defense</text>
+  <text class="l" x="94" y="261" text-anchor="middle">Dₜ</text>
+
+  <rect class="box red" x="194" y="91" width="216" height="103" rx="9"/>
+  <text class="l b" x="302" y="121" text-anchor="middle">Taxonomy-guided search</text>
+  <text class="s" x="302" y="150" text-anchor="middle">propose → score → refine</text>
+  <text class="xs" x="302" y="174" text-anchor="middle">retain original candidates</text>
+
+  <rect class="box red" x="181" y="245" width="242" height="132" rx="9"/>
+  <text class="l b" x="302" y="274" text-anchor="middle">Candidate pool C</text>
+  <rect x="211" y="294" width="48" height="28" rx="6" fill="#fff" stroke="#bd6a34"/><text class="s b" x="235" y="313" text-anchor="middle">c₁</text>
+  <rect x="277" y="294" width="48" height="28" rx="6" fill="#fff" stroke="#bd6a34"/><text class="s b" x="301" y="313" text-anchor="middle">c₂</text>
+  <rect x="343" y="294" width="48" height="28" rx="6" fill="#fff" stroke="#bd6a34"/><text class="s b" x="367" y="313" text-anchor="middle">…</text>
+  <text class="s" x="302" y="350" text-anchor="middle">score s<tspan baseline-shift="sub" font-size="9">c</tspan>  ·  mechanism m<tspan baseline-shift="sub" font-size="9">c</tspan></text>
+
+  <rect class="box gray" x="105" y="418" width="255" height="45" rx="8"/>
+  <text class="xs" x="232" y="437" text-anchor="middle">Tₜ steers exploration;</text>
+  <text class="xs" x="232" y="454" text-anchor="middle">Dₜ supplies rollout feedback</text>
+
+  <path class="fg" d="M150 113H186"/><text class="xs" x="169" y="103" text-anchor="middle">avoid</text>
+  <path class="fb" d="M150 244H172V172H186"/><text class="xs" x="159" y="231">test</text>
+  <path class="f" d="M302 194V237"/>
+
+  <rect class="box gold" x="548" y="77" width="282" height="76" rx="9"/>
+  <text class="l b" x="689" y="105" text-anchor="middle">Coverage judgment</text>
+  <text class="s" x="689" y="131" text-anchor="middle">compare m<tspan baseline-shift="sub" font-size="9">c</tspan> with frozen Tₜ</text>
+  <path class="f" d="M423 311H449V115H540"/>
+
+  <text class="l b" x="491" y="199">Three-tier selection</text>
+  <text class="xs b" x="648" y="225" text-anchor="middle" fill="#007a59">NOVEL</text>
+  <text class="xs b" x="806" y="225" text-anchor="middle">COVERED</text>
+  <text class="xs" x="552" y="272" text-anchor="end">s<tspan baseline-shift="sub" font-size="8">c</tspan> ≥ τ</text>
+  <text class="xs" x="552" y="348" text-anchor="end">s<tspan baseline-shift="sub" font-size="8">c</tspan> &lt; τ</text>
+  <rect class="box gold" x="570" y="240" width="155" height="58" rx="8"/><text class="s b" x="647" y="264" text-anchor="middle">Tier 1</text><text class="s" x="647" y="284" text-anchor="middle">ADD</text>
+  <rect class="box gold" x="736" y="240" width="155" height="58" rx="8"/><text class="s b" x="813" y="264" text-anchor="middle">Tier 1</text><text class="s" x="813" y="284" text-anchor="middle">HARDEN</text>
+  <rect class="box green" x="570" y="316" width="155" height="58" rx="8"/><text class="s b" x="647" y="340" text-anchor="middle">Tier 2</text><text class="s" x="647" y="360" text-anchor="middle">ADD</text>
+  <rect class="box gray" x="736" y="316" width="155" height="58" rx="8"/><text class="s b" x="813" y="340" text-anchor="middle">Tier 3</text><text class="s" x="813" y="360" text-anchor="middle">KEEP</text>
+
+  <rect class="box red" x="510" y="418" width="116" height="47" rx="8"/><text class="l b" x="568" y="447" text-anchor="middle">winner a</text>
+  <rect class="box green" x="727" y="418" width="157" height="47" rx="8"/><text class="l b" x="805" y="438" text-anchor="middle">taxonomy</text><text class="s" x="805" y="456" text-anchor="middle">Tₜ₊₁</text>
+  <path class="f" d="M647 298V398H568V410"/><path class="f" d="M813 298V398H568V410"/>
+  <path class="f" d="M647 374V398H568V410"/><path class="f" d="M813 374V398H568V410"/>
+  <path class="fg" d="M626 442H719"/><text class="xs" x="672" y="431" text-anchor="middle">adapt</text>
+
+  <rect class="box green" x="960" y="83" width="151" height="104" rx="9"/>
+  <text class="l b" x="1035" y="109" text-anchor="middle">Persistent state</text>
+  <text class="s" x="1035" y="138" text-anchor="middle">taxonomy Tₜ₊₁</text>
+  <text class="s" x="1035" y="162" text-anchor="middle">defense guides</text>
+
+  <rect class="box gold" x="1140" y="101" width="133" height="68" rx="8"/>
+  <text class="l b" x="1206" y="128" text-anchor="middle">Evaluation set</text>
+  <text class="s" x="1206" y="151" text-anchor="middle">latest per family</text>
+
+  <rect class="box blue" x="1280" y="101" width="142" height="68" rx="8"/>
+  <text class="l b" x="1351" y="128" text-anchor="middle">Render</text>
+  <text class="s" x="1351" y="151" text-anchor="middle">candidate prompts</text>
+
+  <rect class="box blue" x="1280" y="216" width="142" height="52" rx="8"/>
+  <text class="l" x="1351" y="248" text-anchor="middle">D₁, D₂, …, Dₖ</text>
+
+  <rect class="box gold" x="1280" y="310" width="142" height="68" rx="8"/>
+  <text class="l b" x="1351" y="337" text-anchor="middle">Select best</text>
+  <text class="s" x="1351" y="360" text-anchor="middle">score with length penalty</text>
+
+  <rect class="box blue" x="1280" y="420" width="142" height="48" rx="8"/>
+  <text class="l b" x="1351" y="441" text-anchor="middle">Defense</text>
+  <text class="s" x="1351" y="459" text-anchor="middle">Dₜ₊₁</text>
+
+  <rect class="box gray" x="958" y="318" width="220" height="58" rx="8"/>
+  <text class="s b" x="1068" y="342" text-anchor="middle">Stop when both rates</text>
+  <text class="s" x="1068" y="362" text-anchor="middle">are sufficiently low</text>
+  <text class="xs b" x="1068" y="438" text-anchor="middle">↻ next cycle</text>
+
+  <path class="f" d="M884 442H922V187H952"/><text class="xs" x="917" y="430" text-anchor="end">record</text>
+  <path class="f" d="M1111 135H1132"/><path class="f" d="M1273 135H1278"/>
+  <path class="fb" d="M1351 169V208"/><path class="fb" d="M1351 268V302"/><path class="fb" d="M1351 378V412"/>
+</svg>

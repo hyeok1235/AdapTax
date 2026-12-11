@@ -1,0 +1,1 @@
+"""Defensive components from AdapTax."""
